@@ -5,6 +5,10 @@ packages:
 allowBuilds:
   esbuild: true
 
+minimumReleaseAgeExclude:
+  - cross-spawn@7.1.0 || 7.1.1
+  - minimatch@11.0.7 || 11.0.8
+
 # 直接の依存ではなく、開発ツールの奥にある脆弱な版を引き上げる。
 # 公開物 (dist) には影響しないが、CIと手元の実行環境から取り除く
 overrides:
@@ -15,3 +19,9 @@ overrides:
   undici@>=7.0.0 <7.29.1: ">=7.29.1 <8"
   source-map-js@>=1.0.0 <1.2.2: ">=1.2.2 <2"
   minimatch@>=7.0.0 <11.0.1: ">=11.0.1 <12"
+  cross-spawn@>=7.0.0 <7.1.0: ^7.1.0
+  cross-spawn@>=7.0.0 <7.1.1: ^7.1.1
+  cross-spawn@>=7.0.4 <7.1.0: ^7.1.0
+  minimatch@>=11.0.0 <=11.0.6: ^11.0.7
+  minimatch@>=11.0.3 <=11.0.7: ^11.0.8
+  minimatch@>=7.4.0 <=11.0.7: ^11.0.8
